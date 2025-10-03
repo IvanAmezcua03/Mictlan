@@ -1,0 +1,266 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<form xmlns="http://www.intellij.com/uidesigner/form/" version="1" bind-to-class="vista.formularios.arbolVentana">
+  <grid id="27dc6" binding="arbolVentana" layout-manager="GridLayoutManager" row-count="10" column-count="4" same-size-horizontally="false" same-size-vertically="false" hgap="-1" vgap="-1">
+    <margin top="25" left="30" bottom="25" right="30"/>
+    <constraints>
+      <xy x="20" y="20" width="670" height="446"/>
+    </constraints>
+    <properties>
+      <background color="-26060"/>
+      <preferredSize width="500" height="350"/>
+    </properties>
+    <border type="none"/>
+    <children>
+      <component id="a272c" class="javax.swing.JLabel" binding="jlbArbolID">
+        <constraints>
+          <grid row="1" column="0" row-span="1" col-span="1" vsize-policy="0" hsize-policy="0" anchor="4" fill="0" indent="0" use-parent-layout="false"/>
+        </constraints>
+        <properties>
+          <foreground color="-1544"/>
+          <text value="Arbol ID:"/>
+        </properties>
+      </component>
+      <component id="1cc0b" class="javax.swing.JComboBox" binding="jcbArbolTipo">
+        <constraints>
+          <grid row="2" column="1" row-span="1" col-span="3" vsize-policy="0" hsize-policy="2" anchor="8" fill="1" indent="0" use-parent-layout="false"/>
+        </constraints>
+        <properties>
+          <model>
+            <item value="Pino"/>
+            <item value="Roble"/>
+          </model>
+        </properties>
+      </component>
+      <component id="3d5b7" class="javax.swing.JLabel" binding="jlbArbolTipo">
+        <constraints>
+          <grid row="2" column="0" row-span="1" col-span="1" vsize-policy="0" hsize-policy="0" anchor="4" fill="0" indent="0" use-parent-layout="false"/>
+        </constraints>
+        <properties>
+          <foreground color="-1544"/>
+          <text value="Tipo de árbol:"/>
+        </properties>
+      </component>
+      <component id="5331" class="javax.swing.JLabel" binding="jlbArbolFechaPlantacion">
+        <constraints>
+          <grid row="3" column="0" row-span="1" col-span="1" vsize-policy="0" hsize-policy="0" anchor="4" fill="0" indent="0" use-parent-layout="false"/>
+        </constraints>
+        <properties>
+          <foreground color="-1544"/>
+          <text value="Fecha de plantación:"/>
+        </properties>
+      </component>
+      <component id="80f91" class="javax.swing.JLabel" binding="jlbArbolEdad">
+        <constraints>
+          <grid row="4" column="0" row-span="1" col-span="1" vsize-policy="0" hsize-policy="0" anchor="4" fill="0" indent="0" use-parent-layout="false"/>
+        </constraints>
+        <properties>
+          <foreground color="-1544"/>
+          <text value="Edad del árbol:"/>
+        </properties>
+      </component>
+      <component id="70a40" class="javax.swing.JLabel" binding="jlbArbolCondicion">
+        <constraints>
+          <grid row="5" column="0" row-span="1" col-span="1" vsize-policy="0" hsize-policy="0" anchor="4" fill="0" indent="0" use-parent-layout="false"/>
+        </constraints>
+        <properties>
+          <foreground color="-1544"/>
+          <text value="Estado del árbol:"/>
+        </properties>
+      </component>
+      <component id="4283c" class="javax.swing.JComboBox" binding="jcbDia">
+        <constraints>
+          <grid row="3" column="1" row-span="1" col-span="1" vsize-policy="0" hsize-policy="2" anchor="8" fill="1" indent="0" use-parent-layout="false"/>
+        </constraints>
+        <properties>
+          <model>
+            <item value="1"/>
+            <item value="2"/>
+            <item value="3"/>
+            <item value="4"/>
+            <item value="5"/>
+            <item value="6"/>
+            <item value="7"/>
+            <item value="8"/>
+            <item value="9"/>
+            <item value="10"/>
+            <item value="11"/>
+            <item value="12"/>
+            <item value="13"/>
+            <item value="14"/>
+            <item value="15"/>
+            <item value="16"/>
+            <item value="17"/>
+            <item value="18"/>
+            <item value="19"/>
+            <item value="20"/>
+            <item value="21"/>
+            <item value="22"/>
+            <item value="23"/>
+            <item value="24"/>
+            <item value="25"/>
+            <item value="26"/>
+            <item value="27"/>
+            <item value="28"/>
+            <item value="29"/>
+            <item value="30"/>
+            <item value="31"/>
+          </model>
+        </properties>
+      </component>
+      <component id="b1ee9" class="javax.swing.JComboBox" binding="jcbMes">
+        <constraints>
+          <grid row="3" column="2" row-span="1" col-span="1" vsize-policy="0" hsize-policy="2" anchor="8" fill="1" indent="0" use-parent-layout="false"/>
+        </constraints>
+        <properties>
+          <model>
+            <item value="Enero"/>
+            <item value="Febrero"/>
+            <item value="Marzo"/>
+            <item value="Abril"/>
+            <item value="Mayo"/>
+            <item value="Junio"/>
+            <item value="Julio"/>
+            <item value="Agosto"/>
+            <item value="Septiembre"/>
+            <item value="Octubre"/>
+            <item value="Noviembre"/>
+            <item value="Diciembre"/>
+          </model>
+        </properties>
+      </component>
+      <component id="60916" class="javax.swing.JComboBox" binding="jcbAnio">
+        <constraints>
+          <grid row="3" column="3" row-span="1" col-span="1" vsize-policy="0" hsize-policy="2" anchor="8" fill="1" indent="0" use-parent-layout="false"/>
+        </constraints>
+        <properties>
+          <model>
+            <item value="2024"/>
+            <item value="2023"/>
+            <item value="2022"/>
+            <item value="2021"/>
+            <item value="2020"/>
+          </model>
+        </properties>
+      </component>
+      <component id="64478" class="javax.swing.JTextField" binding="jtfArbolEdad">
+        <constraints>
+          <grid row="4" column="1" row-span="1" col-span="3" vsize-policy="0" hsize-policy="6" anchor="8" fill="1" indent="0" use-parent-layout="false">
+            <preferred-size width="150" height="-1"/>
+          </grid>
+        </constraints>
+        <properties/>
+      </component>
+      <component id="ae2ce" class="javax.swing.JRadioButton" binding="jrbBueno">
+        <constraints>
+          <grid row="5" column="1" row-span="1" col-span="1" vsize-policy="0" hsize-policy="3" anchor="8" fill="0" indent="0" use-parent-layout="false"/>
+        </constraints>
+        <properties>
+          <background color="-26060"/>
+          <foreground color="-1544"/>
+          <text value="Bueno"/>
+        </properties>
+      </component>
+      <component id="1aecd" class="javax.swing.JRadioButton" binding="jrbNormal">
+        <constraints>
+          <grid row="5" column="2" row-span="1" col-span="1" vsize-policy="0" hsize-policy="3" anchor="8" fill="0" indent="0" use-parent-layout="false"/>
+        </constraints>
+        <properties>
+          <background color="-26060"/>
+          <foreground color="-1544"/>
+          <text value="Regular"/>
+        </properties>
+      </component>
+      <component id="7604" class="javax.swing.JRadioButton" binding="jrbMalo">
+        <constraints>
+          <grid row="5" column="3" row-span="1" col-span="1" vsize-policy="0" hsize-policy="3" anchor="8" fill="0" indent="0" use-parent-layout="false"/>
+        </constraints>
+        <properties>
+          <background color="-26060"/>
+          <foreground color="-1544"/>
+          <text value="Malo"/>
+        </properties>
+      </component>
+      <component id="a26a0" class="javax.swing.JLabel">
+        <constraints>
+          <grid row="6" column="1" row-span="1" col-span="1" vsize-policy="0" hsize-policy="0" anchor="4" fill="0" indent="0" use-parent-layout="false"/>
+        </constraints>
+        <properties>
+          <foreground color="-1544"/>
+          <text value="Árbol de:"/>
+        </properties>
+      </component>
+      <component id="ba5e5" class="javax.swing.JLabel">
+        <constraints>
+          <grid row="7" column="0" row-span="1" col-span="1" vsize-policy="0" hsize-policy="0" anchor="8" fill="0" indent="0" use-parent-layout="false"/>
+        </constraints>
+        <properties>
+          <foreground color="-1544"/>
+          <text value="Ayuda:"/>
+        </properties>
+      </component>
+      <component id="73450" class="javax.swing.JTextArea" binding="jtaAyuda">
+        <constraints>
+          <grid row="8" column="0" row-span="1" col-span="4" vsize-policy="6" hsize-policy="6" anchor="0" fill="3" indent="0" use-parent-layout="false">
+            <preferred-size width="150" height="50"/>
+          </grid>
+        </constraints>
+        <properties>
+          <editable value="false"/>
+        </properties>
+      </component>
+      <component id="87659" class="javax.swing.JLabel" binding="jlbTitulo">
+        <constraints>
+          <grid row="0" column="0" row-span="1" col-span="4" vsize-policy="0" hsize-policy="0" anchor="0" fill="0" indent="0" use-parent-layout="false"/>
+        </constraints>
+        <properties>
+          <font size="18" style="1"/>
+          <foreground color="-1544"/>
+          <text value="Árbol"/>
+        </properties>
+      </component>
+      <component id="8480f" class="javax.swing.JTextField" binding="jtfArbolID">
+        <constraints>
+          <grid row="1" column="1" row-span="1" col-span="3" vsize-policy="0" hsize-policy="6" anchor="8" fill="1" indent="0" use-parent-layout="false">
+            <preferred-size width="150" height="-1"/>
+          </grid>
+        </constraints>
+        <properties>
+          <text value=""/>
+        </properties>
+      </component>
+      <component id="fcd8d" class="javax.swing.JButton" binding="jbnAgregarArbol">
+        <constraints>
+          <grid row="9" column="0" row-span="1" col-span="2" vsize-policy="3" hsize-policy="3" anchor="0" fill="1" indent="0" use-parent-layout="false"/>
+        </constraints>
+        <properties>
+          <text value="Agregar Árbol"/>
+        </properties>
+      </component>
+      <component id="84c86" class="javax.swing.JComboBox" binding="jcbArbolPariente">
+        <constraints>
+          <grid row="6" column="2" row-span="1" col-span="2" vsize-policy="0" hsize-policy="2" anchor="8" fill="1" indent="0" use-parent-layout="false"/>
+        </constraints>
+        <properties>
+          <model>
+            <item value="None"/>
+          </model>
+        </properties>
+      </component>
+      <component id="d3c8c" class="javax.swing.JButton" binding="jbnInformacionPariente">
+        <constraints>
+          <grid row="9" column="2" row-span="1" col-span="2" vsize-policy="0" hsize-policy="3" anchor="0" fill="1" indent="0" use-parent-layout="false"/>
+        </constraints>
+        <properties>
+          <text value="Información de Pariente"/>
+        </properties>
+      </component>
+    </children>
+  </grid>
+  <buttonGroups>
+    <group name="jrbEstadoArbol" bound="true">
+      <member id="ae2ce"/>
+      <member id="1aecd"/>
+      <member id="7604"/>
+    </group>
+  </buttonGroups>
+</form>
